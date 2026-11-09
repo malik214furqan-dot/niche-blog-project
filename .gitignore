@@ -1,0 +1,10 @@
+﻿# Environment variables and secrets
+.env
+.env.local
+*.key
+*.secret
+
+# Logs & temp
+*.log
+node_modules/
+.DS_Store
